@@ -1,5 +1,6 @@
 # TEAM Bookus 📒
-순간적으로 많은 트래픽이 몰리더라도 죽지않는 안정적인 선착순 예약 서비스를 목표로 합니다.
+순간적으로 많은 트래픽이 몰리더라도 죽지않는 안정적인 선착순 예약 서비스를 목표로 합니다.  
+[Festa](https://festa.io) 클론을 하고 있습니다.
 
 ### 📌 기획서
 [기획 초안](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D)
