@@ -6,7 +6,7 @@
 [기획서 초안](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ### 📝 데일리 스크럼 기록
-[191105 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.05.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+[191105 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191106-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 [191106 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.06.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ### 📋 Ground Rule 
