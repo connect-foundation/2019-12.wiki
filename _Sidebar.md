@@ -1,4 +1,5 @@
-- [소개](https://github.com/connect-foundation/2019-12/wiki/%EC%86%8C%EA%B0%9C)
+- Bookus
+    - [개요](https://github.com/connect-foundation/2019-12/wiki/%EC%86%8C%EA%B0%9C)
     - [기획서](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 - 규칙
