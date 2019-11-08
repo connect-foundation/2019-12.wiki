@@ -3,7 +3,7 @@
 
 
 ### 📌 기획서
-[기획서 초안](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+[기획서](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ### 📝 데일리 스크럼 기록
 BookUs! 팀은 매일 오전 15분간 스크럼을 갖으며, 현재의 상태를 서로 공유하며 업데이트합니다.  
