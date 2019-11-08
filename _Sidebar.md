@@ -1,15 +1,15 @@
-- Bookus
-    - [개요](https://github.com/connect-foundation/2019-12/wiki/%EA%B0%9C%EC%9A%94)
-    - [기획서](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+### Bookus
+#### [개요](https://github.com/connect-foundation/2019-12/wiki/%EA%B0%9C%EC%9A%94)
+#### [기획서](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-- 규칙
-    - [그라운드 룰](https://github.com/connect-foundation/2019-12/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
-    - [컨벤션](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+### 규칙
+#### [그라운드 룰](https://github.com/connect-foundation/2019-12/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
+#### [컨벤션](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-- 스크럼
-    - [191105 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191105-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-    - [191106 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191106-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-    - [191107 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191107-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+### 스크럼
+#### [191105 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191105-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+#### [191106 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191106-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+#### [191107 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191107-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
 
