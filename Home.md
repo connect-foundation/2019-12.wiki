@@ -13,7 +13,7 @@ BookUs! 팀은 매일 오전 15분간 스크럼을 갖으며, 현재의 상태�
 기획을 하는 단계이므로, 각자의 상태가 아닌 팀 전체의 상태에 대하여 스크럼을 진행합니다.  
 [\`19.11.05. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191106-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 [\`19.11.06. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191105-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-[\`19.11.07 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191107-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+[\`19.11.07. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191107-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 ### 📋 Ground Rule 
