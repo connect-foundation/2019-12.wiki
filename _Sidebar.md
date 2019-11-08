@@ -7,9 +7,13 @@
 #### [컨벤션](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 스크럼
+<details>
+  <summary>스프린트 0주차: 기획 단계</summary>
+
 #### [191105 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191105-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 #### [191106 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191106-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 #### [191107 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191107-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+</details>
 
 
 
