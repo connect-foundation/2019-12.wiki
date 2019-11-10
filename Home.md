@@ -17,7 +17,7 @@ BookUs! 팀은 매일 오전 15분간 스크럼을 갖으며, 현재의 상태�
 - [\`19.11.08. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.08.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 <details>
-  <summary>스프린트 0주차: 기획 단계</summary>
+  <summary>스프린트 1주차</summary>
 
 - [\`19.11.11. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.11.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
