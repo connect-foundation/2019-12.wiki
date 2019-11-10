@@ -25,7 +25,7 @@ BookUs! 팀은 매일 오전 15분간 스크럼을 갖으며, 현재의 상태�
 ### 📋 Ground Rule 
 그라운드 룰은 [다음의 내용](https://github.com/connect-foundation/2019-12/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)을 따릅니다.
 
-### 🌈 Coding Convention
+### 🤝 Coding Convention
 코딩 컨벤션은 Airbnb style을 따르고, 추가적으로 [다음의 내용](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)을 따릅니다.
 
 ### 🐱 Git Rule
