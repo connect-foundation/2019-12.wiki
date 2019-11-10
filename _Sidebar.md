@@ -18,6 +18,7 @@
 <details>
   <summary>스프린트 1주차</summary>  
 
+- [\`19.11.11. 데일리 스크럼]()
 </details>
 
 
