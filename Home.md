@@ -7,6 +7,7 @@
 
 ### 📝 데일리 스크럼 기록
 BookUs! 팀은 매일 오전 15분간 스크럼을 갖으며, **현재의 상태를 서로 공유하며 업데이트**합니다.  
+스프린트가 시작되는 월요일에는 아침 1시간 동안 회의를 하며 스프린트에 대한 계획을 세웁니다.  
 <details>
   <summary>스프린트 0주차: 기획 단계</summary>
 
@@ -19,7 +20,7 @@ BookUs! 팀은 매일 오전 15분간 스크럼을 갖으며, **현재의 상태
 <details>
   <summary>스프린트 1주차</summary>
 
-스프린트가 시작되는 월요일 아침 1시간 동안 회의를 하며 [해당 스프린트에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8)을 세웁니다.  
+[스프린트 1주차에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8)
 - [\`19.11.11. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.11.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.12. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.12.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
