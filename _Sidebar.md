@@ -1,16 +1,17 @@
 ### Bookus
-[개요](https://github.com/connect-foundation/2019-12/wiki)
-[기획서](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+[개요](https://github.com/connect-foundation/2019-12/wiki)  
+[기획서](https://github.com/connect-foundation/2019-12/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)  
 
 ### Rules
 [그라운드 룰](https://github.com/connect-foundation/2019-12/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
-[코딩 컨벤션](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+[코딩 컨벤션](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)  
 
 ### Tech
 
-[테스트 전략](https://github.com/connect-foundation/2019-12/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
-[DevOps](https://github.com/connect-foundation/2019-12/wiki/CI---CD)
-[Infra Structure](https://github.com/connect-foundation/2019-12/wiki/Infra-Structure)
+[테스트 전략](https://github.com/connect-foundation/2019-12/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)  
+[DevOps](https://github.com/connect-foundation/2019-12/wiki/CI---CD)  
+[Infra Structure](https://github.com/connect-foundation/2019-12/wiki/Infra-Structure)  
+
 
 ### Documents
 [Yarn workspace 명령어](https://github.com/connect-foundation/2019-12/wiki/Yarn-workspace-%EB%AA%85%EB%A0%B9%EC%96%B4)
