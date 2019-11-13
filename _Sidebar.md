@@ -7,6 +7,7 @@
 [코딩 컨벤션](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### Tech
+
 [테스트 전략](https://github.com/connect-foundation/2019-12/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
 [DevOps](https://github.com/connect-foundation/2019-12/wiki/CI---CD)
 [Infra Structure](https://github.com/connect-foundation/2019-12/wiki/Infra-Structure)
