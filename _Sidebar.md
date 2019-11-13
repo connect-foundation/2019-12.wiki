@@ -9,7 +9,7 @@
 ### Documents
 - [Yarn workspace 명령어](https://github.com/connect-foundation/2019-12/wiki/Yarn-workspace-%EB%AA%85%EB%A0%B9%EC%96%B4)
 
-### Daily Scrum
+### Daily Scrum & Sprint
 <details>
   <summary>스프린트 0주차: 기획 단계</summary>  
 
