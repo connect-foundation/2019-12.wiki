@@ -33,7 +33,7 @@ describe("Middleware - House", () => {
 });
 ```
 
-## Route with Jest
+## Route with Supertest
 ```javascript
 import supertest from "supertest";
 import status from "http-status";
