@@ -14,7 +14,8 @@
 
 
 ### Documents
-[Yarn workspace 명령어](https://github.com/connect-foundation/2019-12/wiki/Yarn-workspace-%EB%AA%85%EB%A0%B9%EC%96%B4)
+[Yarn workspace 명령어](https://github.com/connect-foundation/2019-12/wiki/Yarn-workspace-%EB%AA%85%EB%A0%B9%EC%96%B4)  
+[개발 환경 설정](https://github.com/connect-foundation/2019-12/wiki/개발-환경)  
 
 ### Daily Scrum & Sprint
 <details>
