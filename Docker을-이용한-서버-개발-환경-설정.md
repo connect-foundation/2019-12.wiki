@@ -1,14 +1,15 @@
-# 개발 환경
-
-### BackEnd
-
 docker를 통한 개발 환경 분리를 함.
 
-##### Node.js
+```shell
+$ cd ./server
+$ docker-compose -f server.dev.compose.yml up -d
+```
+
+#### Node.js
 Volume을 통해 실제 working dir를 마운트하여 개발을 함.
 이미지: https://hub.docker.com/repository/docker/jdd04026/node-nodemon
 
-##### MariaDB
+#### MariaDB
 데이터 유지를 위해 Docker volume을 하나 만들어서 local로 관리함. 
 이미지: https://hub.docker.com/repository/docker/jdd04026/mariadb-locale
 mariadb 의 경우에는 locale이 설정되어 있는 이미지를 기점으로 함.
