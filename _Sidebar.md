@@ -27,12 +27,13 @@
 - [\`19.11.08. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.08.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 <details>
-  <summary>스프린트 1주차</summary>  
+  <summary>스프린트 1주차: 개발 환경 구축</summary>  
 
 [첫 번째 스프린트에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8)입니다.
 - [\`19.11.11. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.11.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.12. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.12.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [\`19.11.13. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.13.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [\`19.11.14. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.14.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 ### Rules
