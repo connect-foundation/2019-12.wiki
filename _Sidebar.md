@@ -37,6 +37,13 @@
 - [\`19.11.15. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.15.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
+### 기술 공유
+<details>
+  <summary>Week 2 기술공유</summary>  
+
+- [Yarn Workspace](https://github.com/connect-foundation/2019-12/wiki/Week2-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5BYarn-Workspace%5D)
+</details>
+
 ### Rules
 [그라운드 룰](https://github.com/connect-foundation/2019-12/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
 [코딩 컨벤션](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)  
