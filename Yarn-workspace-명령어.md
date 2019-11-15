@@ -1,3 +1,6 @@
+### 기술공유로 사용하려고 했던 PPT
+[Yarn workspace](https://github.com/connect-foundation/2019-12/wiki/Week2-기술공유-:-%5BYarn-Workspace%5D)
+
 ### 의존성 모듈 설치
 ```
 yarn
