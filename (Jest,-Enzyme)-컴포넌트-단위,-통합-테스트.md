@@ -43,7 +43,27 @@ describe('App Component', () => {
 });
 
 // Profile Component에 대한 테스트
+```javascript
+// Profile.tsx
+import React from 'react';
 
+interface Props {
+  username: string;
+  name: string;
+}
+
+const Profile: React.FC<Props> = ({ username, name }: Props) => {
+  return (
+    <div>
+      <b>{username}!</b>&nbsp;
+      <span>({name})</span>
+    </div>
+  );
+};
+
+export default Profile;
+
+// Profile.spec.tsx
 describe('<Profile />', () => {
   it('matches snapshot', () => {
     const wrapper = mount(<Profile username="Sungdong Jo" name="Doong" />);
