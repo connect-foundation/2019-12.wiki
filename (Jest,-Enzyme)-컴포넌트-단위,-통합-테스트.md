@@ -41,4 +41,25 @@ describe('App Component', () => {
     expect(counterWrapper.props().counter).to.equal(-1);
   });
 });
+
+// Profile Component에 대한 테스트
+
+describe('<Profile />', () => {
+  it('matches snapshot', () => {
+    const wrapper = mount(<Profile username="Sungdong Jo" name="Doong" />);
+    expect(wrapper).toMatchSnapshot();
+  });
+
+  it('renders username and name', () => {
+    const wrapper = mount(<Profile username="Sungdong Jo" name="Doong" />);
+
+    expect(wrapper.props().username).toBe('Sungdong Jo');
+    expect(wrapper.props().name).toBe('Doong');
+
+    const boldElement = wrapper.find('b');
+    expect(boldElement.contains('Sungdong Jo')).toBe(true);
+    const spanElement = wrapper.find('span');
+    expect(spanElement.text()).toBe('(Doong)');
+  });
+});
 ```
