@@ -38,6 +38,7 @@ BookUs! 팀은 **애자일 프로세스**를 도입하고 있습니다.
 <details>
   <summary>스프린트 2주차: 개발</summary>  
 
+[두번째 스프린트에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/스프린트-2주차) 입니다.
 - [\`19.11.18. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.18.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
