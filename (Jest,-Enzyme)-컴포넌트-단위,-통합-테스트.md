@@ -41,9 +41,11 @@ describe('App Component', () => {
     expect(counterWrapper.props().counter).to.equal(-1);
   });
 });
+```
 
-// Profile Component에 대한 테스트
 ```javascript
+// Profile Component에 대한 테스트
+
 // Profile.tsx
 import React from 'react';
 
