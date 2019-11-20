@@ -43,8 +43,8 @@
 [두번째 스프린트에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/스프린트-2주차) 입니다.
 - [\`19.11.18. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.18.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.19. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.19.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-</details>
 - [\`19.11.20. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.20.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+</details>
 
 ### 회고
 - [2주차 회고](https://github.com/connect-foundation/2019-12/wiki/2주차-회고)
