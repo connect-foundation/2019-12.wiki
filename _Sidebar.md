@@ -51,6 +51,7 @@
 
 ### 회고
 - [2주차 회고](https://github.com/connect-foundation/2019-12/wiki/2주차-회고)
+- [3주차 회고](https://github.com/connect-foundation/2019-12/wiki/3주차-회고)
 
 ### 기술 공유
 <details>
