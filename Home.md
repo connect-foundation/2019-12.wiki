@@ -1,6 +1,3 @@
-# 2주차 기술공유 링크!
-[Yarn Workspace](https://github.com/connect-foundation/2019-12/wiki/Week2-기술공유-:-%5BYarn-Workspace%5D)
-
 # Bookus 📒
 [Festa!](https://festa.io)를 클론을 하면서, **순간적으로 많은 트래픽이 몰리더라도 중단되지 않는 안정적인 선착순 예약 서비스**를 목표로 하고 있습니다.  
 
@@ -52,3 +49,7 @@ BookUs! 팀은 **애자일 프로세스**를 도입하고 있습니다.
 - 코딩 컨벤션은 Airbnb style을 따르고, 추가적으로 [다음의 내용](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)을 따릅니다.
 
 ### 🐱 Git Rule
+
+### 기술공유 링크!
+2주차 [Yarn Workspace](https://github.com/connect-foundation/2019-12/wiki/Week2-기술공유-:-%5BYarn-Workspace%5D)
+3주차 
