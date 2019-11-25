@@ -60,6 +60,7 @@
 - [Yarn Workspace](https://github.com/connect-foundation/2019-12/wiki/Week2-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5BYarn-Workspace%5D)
 </details>
 
+https://github.com/connect-foundation/2019-12/wiki/Week3-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5B%EB%B9%A0%EB%A5%B4%EA%B2%8C-%ED%9B%93%EC%96%B4%EB%B3%B4%EB%8A%94-Testing-React-App%5D
 ### Rules
 [그라운드 룰](https://github.com/connect-foundation/2019-12/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
 [코딩 컨벤션](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)  
