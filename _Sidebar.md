@@ -53,6 +53,8 @@
 
 [세번째 스프린트에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/스프린트-3주차-회의록) 입니다.
 - [\`19.11.25. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.25.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [\`19.11.26. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.26.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [\`19.11.27. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.27.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 ### 회고
