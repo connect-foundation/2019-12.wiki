@@ -18,7 +18,7 @@
 [Docker를 이용한 서버 개발 환경](https://github.com/connect-foundation/2019-12/wiki/Docker을-이용한-서버-개발-환경-설정)  
 [Linting Tools](https://github.com/connect-foundation/2019-12/wiki/Linting-tools)  
 
-### Daily Scrum & Sprint
+### Daily Scrum & Sprint & Retrospect
 <details>
   <summary>스프린트 0주차: 기획 단계</summary>  
 
@@ -37,6 +37,8 @@
 - [\`19.11.13. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.13.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.14. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.14.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [\`19.11.15. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.15.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+[첫 번째 스프린트에 대한 회고](https://github.com/connect-foundation/2019-12/wiki/2주차-회고)입니다.
 </details>
 <details>
   <summary>스프린트 2주차: 개발</summary>  
@@ -47,6 +49,8 @@
 - [\`19.11.20. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.20.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.21. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.21.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [\`19.11.22. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.21.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+[두 번째 스프린트에 대한 회고](https://github.com/connect-foundation/2019-12/wiki/3주차-회고)입니다.
 </details>
 <details>
   <summary>스프린트 3주차: 개발</summary>  
@@ -55,11 +59,8 @@
 - [\`19.11.25. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.25.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.26. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.26.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.27. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.27.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [\`19.11.28. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.28.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
-
-### 회고
-- [2주차 회고](https://github.com/connect-foundation/2019-12/wiki/2주차-회고)
-- [3주차 회고](https://github.com/connect-foundation/2019-12/wiki/3주차-회고)
 
 ### 기술 공유
 <details>
