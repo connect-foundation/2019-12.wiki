@@ -64,16 +64,10 @@
 </details>
 
 ### 기술 공유
-<details>
-  <summary>Week 2 기술공유</summary>  
+- [Week2: Yarn Workspace](https://github.com/connect-foundation/2019-12/wiki/Week2-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5BYarn-Workspace%5D)
+- [Week3: Tesing React App](https://github.com/connect-foundation/2019-12/wiki/Week3-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5B%EB%B9%A0%EB%A5%B4%EA%B2%8C-%ED%9B%93%EC%96%B4%EB%B3%B4%EB%8A%94-Testing-React-App%5D)
+- [Week4: React Infinitescroll with typescript]()
 
-- [Yarn Workspace](https://github.com/connect-foundation/2019-12/wiki/Week2-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5BYarn-Workspace%5D)
-</details>
-
-<details>
-  <summary>Week 3 기술공유</summary>  
-
-- [Tesing React App](https://github.com/connect-foundation/2019-12/wiki/Week3-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5B%EB%B9%A0%EB%A5%B4%EA%B2%8C-%ED%9B%93%EC%96%B4%EB%B3%B4%EB%8A%94-Testing-React-App%5D)
 ### Rules)
 </details>
 
