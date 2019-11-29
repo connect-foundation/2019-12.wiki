@@ -61,6 +61,12 @@ BookUs! 팀은 **애자일 프로세스**를 도입하고 있습니다.
 - [\`19.11.29. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.29.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
+
+### 👷‍♂️ 기술 공유
+- [Week2: Yarn Workspace](https://github.com/connect-foundation/2019-12/wiki/Week2-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5BYarn-Workspace%5D)
+- [Week3: Tesing React App](https://github.com/connect-foundation/2019-12/wiki/Week3-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-:-%5B%EB%B9%A0%EB%A5%B4%EA%B2%8C-%ED%9B%93%EC%96%B4%EB%B3%B4%EB%8A%94-Testing-React-App%5D)
+- [Week4: React Infinitescroll with typescript]()
+
 ### 📋 Rules
 - 그라운드 룰은 [다음의 내용](https://github.com/connect-foundation/2019-12/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)을 따릅니다.
 - 코딩 컨벤션은 Airbnb style을 따르고, 추가적으로 [다음의 내용](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)을 따릅니다.
