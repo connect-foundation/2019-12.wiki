@@ -1,7 +1,4 @@
-# Infinite Scroll with Intersection Observer API
-
 스크롤이 포함된 리스트 컴포넌트를 개발한다고 생각해봅시다.
-
 아래와 같이 3개의 ListItem이 담긴 리스트는 렌더링하는 데 전혀 문제가 없을 것입니다. (한 눈에 들어올 것입니다! 👀)
 
 ```javascript
@@ -110,7 +107,6 @@ threshold는 **target element와 root가 얼마나 교차했을 때(얼마나 �
 이런식으로 isIntersecting 이라는 메소드를 통해서 각 엔트리 엘리먼트들이 교차점에 도달했냐에 따라서 관련 함수들을 실행시킬 수 있습니다.
 
 
-## References:
-
+### References
 - [https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
 - [https://velog.io/@doondoony/IntersectionObserver](https://velog.io/@doondoony/IntersectionObserver)
