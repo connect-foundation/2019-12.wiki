@@ -18,7 +18,7 @@
 [Docker를 이용한 서버 개발 환경](https://github.com/connect-foundation/2019-12/wiki/Docker을-이용한-서버-개발-환경-설정)  
 [Linting Tools](https://github.com/connect-foundation/2019-12/wiki/Linting-tools)  
 
-### Daily Scrum & Sprint & Retrospect
+### 📝 Agile Process
 
 <details>
   <summary>스프린트 0주차: 기획 단계</summary>  
