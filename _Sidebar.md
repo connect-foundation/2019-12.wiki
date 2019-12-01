@@ -6,9 +6,10 @@
 ### Tech
 
 [테스트 전략](https://github.com/connect-foundation/2019-12/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)  
-[DevOps](https://github.com/connect-foundation/2019-12/wiki/CI---CD)  
+[DevOps](https://velog.io/@jdd04026/주니어-개발자의-CICD-도입기-n6k3mkug47)  
 [Infra Structure](https://github.com/connect-foundation/2019-12/wiki/Infra-Structure)  
 [컴포넌트 작성법](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%91%EC%84%B1%EB%B2%95) 
+
 
 
 ### Documents
@@ -17,6 +18,7 @@
 [Yarn workspace 명령어](https://github.com/connect-foundation/2019-12/wiki/Yarn-workspace-%EB%AA%85%EB%A0%B9%EC%96%B4)  
 [Docker를 이용한 서버 개발 환경](https://github.com/connect-foundation/2019-12/wiki/Docker을-이용한-서버-개발-환경-설정)  
 [Linting Tools](https://github.com/connect-foundation/2019-12/wiki/Linting-tools)  
+
 
 ### 📝 Agile Process
 
