@@ -25,44 +25,77 @@
 <details>
   <summary>스프린트 0주차: 기획 단계</summary>  
 
-- [\`19.11.05. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191106-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-- [\`19.11.06. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191105-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-- [\`19.11.07. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/191107-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+- [\`19.11.05. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.05.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+- [\`19.11.06. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.06.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+- [\`19.11.07. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.07.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [\`19.11.08. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.08.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 <details>
   <summary>스프린트 1주차: 개발 환경 구축</summary>  
 
-- [첫 번째 스프린트에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8)입니다.
+- [1주차 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D)
 - [\`19.11.11. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.11.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.12. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.12.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [\`19.11.13. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.13.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.14. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.14.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [\`19.11.15. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.15.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [첫 번째 스프린트에 대한 회고](https://github.com/connect-foundation/2019-12/wiki/2주차-회고)입니다.
+- [1주차 회고](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 </details>
 <details>
   <summary>스프린트 2주차: 개발</summary>  
 
-- [두번째 스프린트에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/스프린트-2주차) 입니다.
+- [2주차 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D)
 - [\`19.11.18. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.18.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.19. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.19.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.20. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.20.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.21. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.21.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [\`19.11.22. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.21.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-- [두 번째 스프린트에 대한 회고](https://github.com/connect-foundation/2019-12/wiki/3주차-회고)입니다.
+- [2주차 회고](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 </details>
 <details>
   <summary>스프린트 3주차: 개발</summary>  
 
-- [세번째 스프린트에 대한 계획](https://github.com/connect-foundation/2019-12/wiki/스프린트-3주차-회의록) 입니다.
+- [3주차 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98)
 - [\`19.11.25. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.25.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.26. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.26.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.27. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.27.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.11.28. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.28.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [\`19.11.29. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.11.29.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-- [세 번째 스프린트에 대한 회고](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)입니다.
+- [3주차 회고](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+</details>
+<details>
+  <summary>👉 스프린트 4주차: 개발</summary>  
+
+- [4주차 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98)
+- [\`19.12.02. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.02.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- \`19.12.03. 데일리 스크럼
+- \`19.12.04. 데일리 스크럼
+- \`19.12.05. 데일리 스크럼  
+- \`19.12.06. 데일리 스크럼
+- 4주차 회고
+</details>
+<details>
+  <summary>스프린트 5주차</summary>  
+
+- 5주차 계획
+- \`19.12.09. 데일리 스크럼
+- \`19.12.10. 데일리 스크럼
+- \`19.12.11. 데일리 스크럼
+- \`19.12.12. 데일리 스크럼  
+- \`19.12.13. 데일리 스크럼
+- 5주차 회고
+</details>
+<details>
+  <summary>스프린트 6주차</summary>  
+
+- 6주차 계획
+- \`19.12.16. 데일리 스크럼
+- \`19.12.17. 데일리 스크럼
+- \`19.12.18. 데일리 스크럼
+- \`19.12.19. 데일리 스크럼  
+- \`19.12.20. 데일리 스크럼
+- 6주차 회고
 </details>
 
 ### 👷‍♂️ Technique Writing
