@@ -67,7 +67,7 @@ BookUs! 팀은 **애자일 프로세스**를 도입하고 있습니다.
 - [\`19.12.02. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.02.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.12.03. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.03.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.12.04. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.04.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- \`19.12.05. 데일리 스크럼  
+- [\`19.12.05. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.05.-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - \`19.12.06. 데일리 스크럼
 - 4주차 회고
 </details>
