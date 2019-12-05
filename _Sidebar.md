@@ -11,13 +11,19 @@
 [컴포넌트 작성법](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%91%EC%84%B1%EB%B2%95) 
 
 
-
 ### Documents
 
 [데이터베이스 스키마](https://github.com/connect-foundation/2019-12/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%82%A4%EB%A7%88)  
 [Yarn workspace 명령어](https://github.com/connect-foundation/2019-12/wiki/Yarn-workspace-%EB%AA%85%EB%A0%B9%EC%96%B4)  
 [Docker를 이용한 서버 개발 환경](https://github.com/connect-foundation/2019-12/wiki/Docker을-이용한-서버-개발-환경-설정)  
 [Linting Tools](https://github.com/connect-foundation/2019-12/wiki/Linting-tools)  
+
+### Stress Testing Log
+<details>
+  <summary>테스트 로그</summary>  
+
+- \[1차 테스트](https://github.com/connect-foundation/2019-12/wiki/1차-스트레스-테스트)
+</details>
 
 
 ### 📝 Agile Process
