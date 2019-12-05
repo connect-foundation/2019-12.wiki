@@ -22,7 +22,7 @@
 <details>
   <summary>테스트 로그</summary>  
 
-- \[1차 테스트](https://github.com/connect-foundation/2019-12/wiki/1차-스트레스-테스트)
+[1차 테스트](https://github.com/connect-foundation/2019-12/wiki/1차-스트레스-테스트)
 </details>
 
 
