@@ -78,7 +78,7 @@
 - [\`19.12.03. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.03.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.12.04. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.04.-데일리-스크럼)
 - [\`19.12.05. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.05.-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- \`19.12.06. 데일리 스크럼
+- [\`19.12.06. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.06.-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - 4주차 회고
 </details>
 <details>
