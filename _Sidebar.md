@@ -79,7 +79,7 @@
 - [\`19.12.04. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.04.-데일리-스크럼)
 - [\`19.12.05. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.05.-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.12.06. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.06.-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- 4주차 회고
+- [4주차 회고](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 </details>
 <details>
   <summary>스프린트 5주차</summary>  
