@@ -9,6 +9,7 @@
 [DevOps](https://velog.io/@jdd04026/주니어-개발자의-CICD-도입기-n6k3mkug47)  
 [Infra Structure](https://github.com/connect-foundation/2019-12/wiki/Infra-Structure)  
 [컴포넌트 작성법](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%91%EC%84%B1%EB%B2%95) 
+[Client Sturcture](https://velog.io/@jdd04026/React-Hooks-API로-Redux-따라해보기)
 
 
 ### Documents
