@@ -101,7 +101,7 @@
 - [\`19.12.17. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.17.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - \`19.12.18. 데일리 스크럼
 - [\`19.12.19. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.19.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-- \`19.12.20. 데일리 스크럼
+- [\`19.12.20. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.20.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - 6주차 회고
 </details>
 
