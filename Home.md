@@ -79,7 +79,7 @@ BookUs! 팀은 **애자일 프로세스**를 도입하고 있습니다.
 - [\`19.12.10. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.10.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.12.11. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.11.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.12.12. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.12.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- \`19.12.13. 데일리 스크럼
+- [\`19.12.13. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.12.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [5주차 회고](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 </details>
 <details>
@@ -88,9 +88,9 @@ BookUs! 팀은 **애자일 프로세스**를 도입하고 있습니다.
 - [6주차 계획](https://github.com/connect-foundation/2019-12/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-6%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98)
 - [\`19.12.16. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.16.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.12.17. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.17.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- \`19.12.18. 데일리 스크럼
+- [\`19.12.18. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.17.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [\`19.12.19. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.19.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-- \`19.12.20. 데일리 스크럼
+- [\`19.12.20. 데일리 스크럼](https://github.com/connect-foundation/2019-12/wiki/%6019.12.20.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - 6주차 회고
 </details>
 
