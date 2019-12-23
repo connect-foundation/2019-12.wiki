@@ -3,7 +3,7 @@
 
 ### Deploy
 - [Bookus!](http://www.foorg.xyz) 배포한 홈페이지입니다.
-- [📕 Storybook with React](https://compassionate-swartz-fe4719.netlify.com/)
+- [📕 Storybook with React](https://storybook.bookus.kr/)
 
 ### Links
 - [Travis-CI](https://travis-ci.org/connect-foundation/2019-12): 테스트 결과를 보여줌.
