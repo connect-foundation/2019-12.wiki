@@ -5,7 +5,7 @@
 
 ### Tech
 
-[테스트 전략](https://github.com/connect-foundation/2019-12/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)  
+[테스트 전략](https://velog.io/@sdong001/%EC%8B%A4%EC%9A%A9%EC%A0%81%EC%9D%B8-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)  
 [DevOps](https://velog.io/@jdd04026/주니어-개발자의-CICD-도입기-n6k3mkug47)  
 [Infra Structure](https://github.com/connect-foundation/2019-12/wiki/Infra-Structure)  
 [컴포넌트 작성법](https://github.com/connect-foundation/2019-12/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%91%EC%84%B1%EB%B2%95)   
